@@ -31,6 +31,15 @@ A sophisticated machine learning web application that detects spam messages usin
 
 *Note: Metrics based on test set evaluation*
 
+## Screenshots
+| Predicting SPAM |
+|--------------|
+![Spam](screenshots/spam.jpg) |
+
+| Predicting HAM |
+|-------------|
+| ![Ham](screenshots/ham.jpg) |
+
 
 ## Project Structure
 
